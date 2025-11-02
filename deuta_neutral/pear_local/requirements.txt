@@ -1,0 +1,10 @@
+fastapi==0.115.*
+uvicorn[standard]==0.30.*
+httpx==0.27.*
+pydantic==2.*
+numpy==2.*
+pandas==2.*
+statsmodels==0.14.*
+scipy==1.14.*
+plotly==5.*
+python-dateutil==2.*
